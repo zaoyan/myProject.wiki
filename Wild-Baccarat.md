@@ -1,8 +1,8 @@
 This is a hot poker game of baccarat, the interface is gorgeous and easy to operate, full of fun and fun. After entering the game, click the start button to enter the main interface of the game to start the game, start the game player has 1000 chips, select the game chips to bet, have 3 different types of betting, betting time not more than 300 chips, define the bet after click on the deal button to start licensing game, each round of licensing is the result and the winner will win. The rules are simple and clear. Let's play.
 
-![11111](http://pic.suiyiyun.cn/597690/imageOne.jpg)
+![111111](http://pic.suiyiyun.cn/597690/imageOne_131623112972152890.jpg)
 
-![22222](http://pic.suiyiyun.cn/597690/imageTwo.jpg)
+![222222](http://pic.suiyiyun.cn/597690/imageTwo_131623112979633359.jpg)
 
 Features
 
