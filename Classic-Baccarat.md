@@ -1,9 +1,9 @@
 Red Dog baccarat, a card game in France, is a popular casino game with the world. In twentieth Century, the game came into Macao from the United States and had an oriental name, "baccarat". Today, baccarat is one of the most popular gambling games in casinos around the world.
 
 
-![imageone](http://pic.suiyiyun.cn/597690/imageOne.jpg)
+![imageone](http://pic.suiyiyun.cn/597690/imageOne_131623094908578672.jpg)
 
-![imagetwo](http://pic.suiyiyun.cn/597690/imageTwo.jpg)
+![imagetwo](http://pic.suiyiyun.cn/597690/imageTwo_131623094927318906.jpg)
 
 Features
 
