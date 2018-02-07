@@ -34,4 +34,3 @@ We pledge to have an open and welcoming environment. See our Code of Conduct.
 Project Sponsor
 
 StackPath
-
