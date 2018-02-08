@@ -1,4 +1,4 @@
-Can you react quickly on the table on this table and break the door of your opponent?
+There are two types of games to play in different modes according to your hobbies.Can you react quickly on the table on this table and break the door of your opponent?
 
 
 ![111](http://pic.suiyiyun.cn/597690/image1.jpg)
